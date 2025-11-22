@@ -57,4 +57,4 @@ Save & exit.
 source ~/.bashrc
 ```
 
-# 🎉 Done!
+# 🎉 Done, you are good to go :) !
